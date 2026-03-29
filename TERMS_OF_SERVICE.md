@@ -67,4 +67,4 @@ These Terms are governed by the laws of the Federal Republic of Germany. Any dis
 If you have questions about these Terms, contact us at:
 
 **eab solutions**
-Email: legal@eab-solutions.net
+Email: support@eab-solutions.net

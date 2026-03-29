@@ -6,5 +6,5 @@ Legal documents for [ocSHELL](https://apps.apple.com/app/ocshell) — the native
 - [Privacy Policy](PRIVACY_POLICY.md)
 
 **Developer:** eab solutions
-**Contact:** legal@eab-solutions.net
+**Contact:** support@eab-solutions.net
 **Last updated:** 2026-03-29

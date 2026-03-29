@@ -89,4 +89,4 @@ We may update this Privacy Policy from time to time. Changes will be posted in t
 If you have questions about this Privacy Policy, contact us at:
 
 **eab solutions**
-Email: privacy@eab-solutions.net
+Email: support@eab-solutions.net
